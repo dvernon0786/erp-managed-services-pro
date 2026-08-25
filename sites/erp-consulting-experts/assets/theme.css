@@ -1,0 +1,9 @@
+/* erp-consulting-experts.com brand override — only the 4 accent tokens
+   change; neutrals/spacing/radius/breakpoints stay identical to the
+   shared Cold Sun chassis per the design system's sister-brand rules. */
+:root{
+  --color-accent:#4FA3D1;
+  --color-accent-hover:#3f86ab;
+  --color-accent-dim:rgba(79,163,209,.12);
+  --color-accent-border:rgba(79,163,209,.25);
+}

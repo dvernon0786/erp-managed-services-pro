@@ -1,0 +1,9 @@
+{
+  "name": "erp-managed-services-pro",
+  "private": true,
+  "type": "module",
+  "description": "Static site repo. scripts/ is a one-time migration tool, not a build step — see CLAUDE.md.",
+  "devDependencies": {
+    "node-html-parser": "^6.1.13"
+  }
+}
